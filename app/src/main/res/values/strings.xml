@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">Article App</string>
+
+    <!-- library article components -->
+    <string name="library_author">Marco Dela Cruz</string>
+    <string name="library_time">• 6 hours ago</string>
+    <string name="library_title">A Quick Guide to Filipino Breakfasts</string>
+    <string name="library_article_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\n\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+
+    <!-- news article components -->
+    <string name="news_author_name">Dino Lim</string>
+    <string name="news_time">• 6 hours ago</string>
+    <string name="news_title">Schools Launch a Week of Coding Workshops</string>
+    <string name="news_article_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\n\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+
+    <!-- top bar -->
+    <string name="top_menu">Menu</string>
+    <string name="top_notifications">Notifications</string>
+
+    <!-- bottom menu -->
+    <string name="home">Home</string>
+    <string name="favorites">Favorites</string>
+    <string name="profile">Profile</string>
+
+    <!-- categories -->
+    <string name="all">All</string>
+    <string name="tech">Tech</string>
+    <string name="news">News</string>
+    <string name="lifestyle">Lifestyle</string>
+    <string name="design">Design</string>
+    <string name="science">Science</string>
+    <string name="food">Food</string>
+
+    <!-- welcome, login, get started screens -->
+    <string name="get_started">Get Started</string>
+    <string name="login">Log in</string>
+    <string name="first_name_hint">First Name</string>
+    <string name="middle_name_hint">Middle Name (optional)</string>
+    <string name="last_name_hint">Last Name</string>
+    <string name="username_hint">Username</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+
+    <!-- home screen -->
+    <string name="home_breaking_news">Breaking News</string>
+    <string name="home_news_view_all">View All</string>
+    <string name="home_library">Library</string>
+    <string name="home_headlines">Headlines</string>
+
+    <!-- search screen -->
+    <string name="discover">Discover</string>
+    <string name="search_hint">"Search Articles</string>
+    <string name="empty_search">No Articles Found</string>
+
+    <!-- profile screen -->
+    <string name="my_profile">Profile</string>
+    <string name="my_name">Hanni</string>
+    <string name="my_bio">Writer</string>
+    <string name="edit_name">Edit name</string>
+    <string name="my_articles">My Articles</string>
+    <string name="my_article_title">My Top 10 Coffee</string>
+    <string name="new_article">+ New Article</string>
+    <string name="my_meta">Tech • 2 hours ago</string>
+
+    <!-- Edit Article screen hints-->
+    <string name="my_title_hint">Title</string>
+    <string name="my_category_hint">Category</string>
+    <string name="my_write_article_hint">Write your article here</string>
+    <string name="my_save_button">Save</string>
+    <string name="upload_article_images">Upload article image/s</string>
+    <string name="one_image_selected">1 image selected</string>
+    <string name="multiple_images_selected">%1$d images selected</string>
+
+    <!-- messages -->
+    <string name="blank_favorites">No favorites yet. Tap the bookmark on an article to save it here.</string>
+    <string name="empty_article">You haven/t written yet. tap New Article to start.</string>
+    <string name="search_screen_msg">Articles from all around the world</string>
+    <string name="headlines_screen_msg">News Alert</string>
+
+    <!-- content description -->
+    <string name="content_back">Back</string>
+    <string name="content_search">Search</string>
+    <string name="content_notifications">Notifications</string>
+    <string name="content_favorites">Favorites</string>
+    <string name="content_article_image">Article image thumbnail</string>
+
+    <!-- Common Errors -->
+    <string name="commons_error_title">We hit a bump</string>
+    <string name="commons_error_message">Something went wrong. Please try again.</string>
+    <string name="common_network_msg">Unstable internet connection. Please try again later.</string>
+    <string name="common_something_went_wrong_msg">Something went wrong. Please try again later.</string>
+
+    <!-- Loading -->
+    <string name="loading">Please wait...</string>
+
+    <!-- Dialogs: register / login -->
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_check_details_title">Check your details</string>
+    <string name="dialog_no_connection_title">No connection</string>
+    <string name="registering">Creating your account...</string>
+    <string name="logging_in">Logging you in...</string>
+    <string name="register_hint_link">What should I enter?</string>
+    <string name="register_hint_title">Before you sign up</string>
+    <string name="register_hint_msg">First name, last name and username are required.\nMiddle name is optional.\nEmail must be valid, like name@example.com.\nPassword must be at least 6 characters.</string>
+    <string name="register_success_title">Account created</string>
+    <string name="register_success_msg">Your account was created successfully. Please log in to continue.</string>
+    <string name="go_to_login">Go to log in</string>
+    <string name="register_failed_title">Registration failed</string>
+    <string name="register_try_again">Please review your details and try again.</string>
+    <string name="login_hint_link">Need help logging in?</string>
+    <string name="login_hint_title">Logging in</string>
+    <string name="login_hint_msg">Enter the email and password you used when you signed up.\nDon\'t have an account yet? Go back and tap Get Started.</string>
+    <string name="login_failed_title">Login failed</string>
+    <string name="login_try_again">Please check your email and password and try again.</string>
+</resources>
+

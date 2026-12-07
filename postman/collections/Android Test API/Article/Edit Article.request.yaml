@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{url}}/api/article/edit.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content:
+    - type: text
+      key: article_id
+      value: "1"
+    - type: text
+      key: name
+      value: Loreeeeem
+    - type: text
+      key: description
+      value: Lorem ipsum sit dolor amet
+    - type: file
+      key: image
+      src: []
+order: 4000

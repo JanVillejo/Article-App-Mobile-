@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="@dimen/dimen_6" >
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/newsImageView"
+        android:layout_width="@dimen/dimen_100"
+        android:layout_height="@dimen/dimen_100"
+        android:scaleType="centerCrop"
+        app:cardCornerRadius="@dimen/dimen_20"
+        app:cardElevation="@dimen/dimen_4"
+        android:src="@drawable/img_article_temp"
+        app:shapeAppearanceOverlay="@style/shape_appearance_overlay_app_corner12" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/dimen_12"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/newsCategoryTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif"
+            android:text="@string/news"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/font_12" />
+
+        <TextView
+            android:id="@+id/newsTitleTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_4"
+            android:fontFamily="sans-serif"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="@string/news_title"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/font_16"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/newsAuthorImageView"
+                android:layout_width="@dimen/dimen_24"
+                android:layout_height="@dimen/dimen_24"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_author_profile"
+                app:shapeAppearanceOverlay="@style/shape_appearance_overlay_app_corner12" />
+
+            <TextView
+                android:id="@+id/newsAuthorTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dimen_6"
+                android:fontFamily="sans-serif"
+                android:text="@string/news_author_name"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/font_12" />
+
+            <TextView
+                android:id="@+id/newsTimeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:text="@string/news_time"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/font_12" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

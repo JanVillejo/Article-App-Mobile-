@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_400">
+
+                <androidx.viewpager2.widget.ViewPager2
+                    android:id="@+id/articleImagesViewPager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType = "centerCrop"
+                    android:orientation="horizontal" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/ic_bg_gradient"
+                    android:importantForAccessibility="no" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/dimen_16"
+                    android:paddingBottom="@dimen/dimen_48">
+
+                    <TextView
+                        android:id="@+id/articleCategoryTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dimen_6"
+                        android:background="@drawable/ic_bg_category_chip"
+                        android:paddingHorizontal="@dimen/dimen_12"
+                        android:paddingVertical="@dimen/dimen_4"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/font_14"
+                        tools:text="@string/news" />
+
+                    <TextView
+                        android:id="@+id/articleTitleTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dimen_6"
+                        android:fontFamily="sans-serif"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/font_28"
+                        android:textStyle="bold"
+                        tools:text="@string/news_title" />
+
+                    <TextView
+                        android:id="@+id/articleTimeTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dimen_8"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/font_12"
+                        tools:text="@string/news_time" />
+
+                    <LinearLayout
+                        android:id="@+id/articleImageDots"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingBottom="@dimen/dimen_16"
+                        android:visibility="gone"
+                        tools:visibility="visible" />
+
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/ic_bg_article_sheet"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/dimen_16"
+                android:paddingTop="@dimen/dimen_24"
+                android:paddingBottom="@dimen/dimen_24">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/authorProfileShapeableImageView"
+                        android:layout_width="@dimen/dimen_24"
+                        android:layout_height="@dimen/dimen_24"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_author_profile"
+                        app:shapeAppearanceOverlay="@style/shape_appearance_overlay_app_corner12" />
+
+                    <TextView
+                        android:id="@+id/articleAuthorTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dimen_10"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/font_20"
+                        android:textStyle="bold"
+                        tools:text="@string/news_author_name" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/articleBodyTextView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/dimen_16"
+                    android:lineSpacingExtra="@dimen/dimen_6"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/font_16"
+                    tools:text="@string/news_article_body" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <ImageButton
+        android:id="@+id/backImageButton"
+        android:layout_width="@dimen/dimen_40"
+        android:layout_height="@dimen/dimen_40"
+        android:layout_gravity="top|start"
+        android:layout_margin="@dimen/dimen_16"
+        android:background="@drawable/ic_bg_back_button"
+        android:contentDescription="@string/content_back"
+        android:padding="@dimen/dimen_8"
+        android:src="@drawable/ic_back"
+        app:tint="@color/screen_bg" />
+
+    <ImageButton
+        android:id="@+id/bookmarkImageButton"
+        android:layout_width="@dimen/dimen_40"
+        android:layout_height="@dimen/dimen_40"
+        android:layout_gravity="top|end"
+        android:layout_margin="@dimen/dimen_16"
+        android:background="@drawable/ic_bg_back_button"
+        android:contentDescription="@string/content_favorites"
+        android:padding="@dimen/dimen_8"
+        android:src="@drawable/ic_favorites"
+        app:tint="@color/screen_bg" />
+
+</FrameLayout>

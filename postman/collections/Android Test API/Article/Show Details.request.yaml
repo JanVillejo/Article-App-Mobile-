@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/api/article/show.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: json
+  content: '{ "article_id": 46}'
+order: 2000

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.imageview.ShapeableImageView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/articleCarouselImageView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginEnd="@dimen/dimen_8"
+    android:contentDescription="@string/content_article_image"
+    android:scaleType="fitCenter"
+    app:shapeAppearanceOverlay="@style/shape_appearance_overlay_app_corner12" />
