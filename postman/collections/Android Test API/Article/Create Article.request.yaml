@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/api/article/create.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: Lorem ipsum
+    - type: text
+      key: description
+      value: ""
+    - type: file
+      key: image
+      src:
+        - /C:/Users/Celina Dichoso/Downloads/Sample Images/bg.jpeg
+order: 3000

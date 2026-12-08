@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg"
+    android:orientation="vertical"
+    android:padding="@dimen/dimen_16">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/deleted_articles"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/font_24"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/deletedArticlesEmptyTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/font_14"
+        android:visibility="gone" />
+
+</LinearLayout>

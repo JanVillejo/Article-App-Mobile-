@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{url}}/api/article/all.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content:
+    - type: text
+      key: per_page
+      value: ""
+    - type: text
+      key: page
+      value: ""
+order: 1000

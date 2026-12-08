@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/api/auth/logout.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content: []
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Logout Successful\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      \    pm.environment.set(\"token\", \"\");\r
+
+      });\r\n"
+    language: text/javascript
+order: 4000

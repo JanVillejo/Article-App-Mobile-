@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Colors -->
+    <color name="text_primary">#FF000000</color>
+    <color name="text_secondary">#848482</color>
+    <color name="text_tab">#FBFBFA</color>
+    <color name="text_card">#757575</color>
+
+    <!-- Screen Backgrounds -->
+    <color name="screen_bg">#FFFFFF</color>
+    <color name="splashscreen_bg">#EDE9E8</color>
+    <color name="login_bg">#F5F5F5</color>
+
+    <color name="transparent">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="indicator">#4169E1</color>
+    <color name="card_background">#E0E0E0</color>
+    <color name="unselected_tab">#9E9E9E</color>
+    <color name="img_bg">#BDBDBD</color>
+
+    <color name="ongoing">#3275FE</color>
+    <color name="pending">#F2A800</color>
+    <color name="approved">#1D8A5F</color>
+    <color name="declined">#F85757</color>
+</resources>

@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/api/article/delete.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content:
+    - type: text
+      key: article_id
+      value: "1"
+order: 5000

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/libraryTitleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/dimen_10"
+        android:fontFamily="sans-serif"
+        android:text="@string/home_library"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/font_28"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dimen_16"
+        android:fontFamily="sans-serif"
+        android:text="@string/library_screen_msg"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/font_12" />
+
+    <HorizontalScrollView
+        android:id="@+id/categoryScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_16"
+        android:clipToPadding="false"
+        android:fillViewport="false"
+        android:overScrollMode="never" >
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/categoryChipGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/dimen_16"
+            app:chipSpacingHorizontal="@dimen/dimen_8"
+            app:singleLine="true"
+            app:singleSelection="true"
+            app:selectionRequired="true" >
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/categoryAllChip"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dimen_36"
+                android:checkable="true"
+                android:checked="true"
+                android:text="@string/category_all"
+                android:textColor="@color/text_tab"
+                android:textSize="@dimen/font_12"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/indicator"
+                app:chipCornerRadius="@dimen/dimen_30"
+                app:chipStrokeWidth="0dp"
+                app:rippleColor="@android:color/transparent" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/categoryFeaturedChip"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dimen_36"
+                android:checkable="true"
+                android:text="@string/category_featured"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/font_12"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/card_background"
+                app:chipCornerRadius="@dimen/dimen_50"
+                app:chipStrokeWidth="0dp"
+                app:rippleColor="@android:color/transparent" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/categoryRecentChip"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dimen_36"
+                android:checkable="true"
+                android:text="@string/category_recent"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/font_12"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/card_background"
+                app:chipCornerRadius="@dimen/dimen_50"
+                app:chipStrokeWidth="0dp"
+                app:rippleColor="@android:color/transparent" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/libraryRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="@dimen/dimen_16"
+        android:paddingTop="@dimen/dimen_14"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_library_article_card" />
+</LinearLayout>

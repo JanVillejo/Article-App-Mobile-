@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/api/profile/show.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content: []
+order: 1000

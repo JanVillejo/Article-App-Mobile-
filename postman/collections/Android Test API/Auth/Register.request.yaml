@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{url}}/api/auth/register.json"
+method: POST
+headers:
+  device-id: NH78323A
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\": \"John\",\r
+
+    \    \"lastname\": \"Doe\",\r
+
+    \    \"middlename\": \"\",\r
+
+    \    \"username\": \"johndoe\",\r
+
+    \    \"email\": \"johndoe1@email.com\",\r
+
+    \    \"password\": \"Pass123@\"\r
+
+    }"
+order: 5000

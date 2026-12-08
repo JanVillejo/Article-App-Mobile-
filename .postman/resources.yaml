@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 480337b7-08b9-4389-8d41-5ea06d1008b9
+
+cloudResources:
+  collections:
+    ../postman/collections/Android Test API: 2d4ca00e-c0be-4f01-b53f-230111fb6e3e
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/

@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{url}}/api/auth/refresh-token.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content: []
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Refresh Token Successful\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Validate JSON Response\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    pm.environment.set(\"token\", jsonData.token);\r
+
+      \r
+
+      });\r\n"
+    language: text/javascript
+order: 3000

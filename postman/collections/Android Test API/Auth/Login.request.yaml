@@ -1,0 +1,33 @@
+$kind: http-request
+url: "{{url}}/api/auth/login.json"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"johndoe\",\r
+
+    \    \"password\": \"Pass123@\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Login Successfully\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Validate JSON Response\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    pm.environment.set(\"token\", jsonData.token);\r
+
+      \r
+
+      });\r\n"
+    language: text/javascript
+order: 1000

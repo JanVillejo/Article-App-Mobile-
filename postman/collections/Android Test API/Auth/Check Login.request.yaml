@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/api/auth/check-login.json"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+body:
+  type: formdata
+  content: []
+order: 2000
